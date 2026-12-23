@@ -8,4 +8,4 @@ Atividades práticas, o porquê pedagógico e materiais para imprimir, para pais
 
 ## Arquivos
 
-- [S00-TESTE: arquivo de teste de distribuição (sem conteúdo pedagógico)](pdf/S00-TESTE_arquivo-de-teste_v01.pdf)
+- [S00-TESTE: arquivo de teste de distribuição (sem conteúdo pedagógico)](S00-TESTE_arquivo-de-teste_v01.pdf)
